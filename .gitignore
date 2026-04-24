@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+git add .gitignore
+git rm --cached package-lock.json

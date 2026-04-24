@@ -1,12 +1,14 @@
 import React from 'react';
 import './styles/App.css';
-import ExampleComponent from './components/ExampleComponent';
+import ContactForm from './components/ContactForm';
 
 const App: React.FC = () => {
     return (
         <div className="App">
-            <h1>Welcome to My React App</h1>
-            <ExampleComponent />
+            <main className="app-content">
+                <h1>Mi aplicación React</h1>
+                <ContactForm />
+            </main>
         </div>
     );
 };

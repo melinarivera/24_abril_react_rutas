@@ -26,3 +26,67 @@ h1, h2, h3 {
 .button:hover {
     background-color: #0056b3;
 }
+
+.app-content {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form {
+    display: grid;
+    gap: 16px;
+}
+
+.form-header h2 {
+    margin-bottom: 8px;
+}
+
+.form-field,
+.form-checkbox {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-field input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.form-checkbox {
+    flex-direction: row;
+    align-items: center;
+}
+
+.form-checkbox input {
+    margin-right: 10px;
+}
+
+.form-submit {
+    padding: 12px 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-submit:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+.form-success {
+    margin-top: 16px;
+    padding: 14px;
+    border: 1px solid #d4edda;
+    background-color: #e9f7ef;
+    color: #155724;
+    border-radius: 6px;
+}
